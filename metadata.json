@@ -1,0 +1,8 @@
+
+{
+  "name": "QMS-Brain | DeepSeek Edition",
+  "description": "An intelligent knowledge base for medical device quality systems, powered by DeepSeek-R1 local inference for maximum privacy and accuracy.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

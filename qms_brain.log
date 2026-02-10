@@ -1,0 +1,210 @@
+2026-02-10 13:40:15,017 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 13:40:26,928 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:40:26,931 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:40:26,935 [INFO] QMS-Brain: Completed GET / in 6.54ms | Status: 200
+2026-02-10 13:40:56,788 [INFO] QMS-Brain: Incoming GET /.well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:40:56,788 [WARNING] QMS-Brain: Static resource not found: .well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:40:56,790 [INFO] QMS-Brain: Completed GET /.well-known/appspecific/com.chrome.devtools.json in 1.54ms | Status: 404
+2026-02-10 13:43:19,248 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:43:19,248 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:43:19,252 [INFO] QMS-Brain: Completed GET / in 4.36ms | Status: 200
+2026-02-10 13:43:27,569 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 13:43:31,943 [INFO] QMS-Brain: Incoming GET /.well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:43:31,944 [WARNING] QMS-Brain: Static resource not found: .well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:43:31,945 [INFO] QMS-Brain: Completed GET /.well-known/appspecific/com.chrome.devtools.json in 2.59ms | Status: 404
+2026-02-10 13:43:33,803 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:43:33,803 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:43:33,805 [INFO] QMS-Brain: Completed GET / in 2.86ms | Status: 200
+2026-02-10 13:43:33,826 [INFO] QMS-Brain: Incoming GET /.well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:43:33,826 [WARNING] QMS-Brain: Static resource not found: .well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:43:33,828 [INFO] QMS-Brain: Completed GET /.well-known/appspecific/com.chrome.devtools.json in 1.76ms | Status: 404
+2026-02-10 13:48:33,641 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 13:48:36,640 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:48:36,641 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:48:36,643 [INFO] QMS-Brain: Completed GET / in 3.03ms | Status: 200
+2026-02-10 13:48:37,674 [INFO] QMS-Brain: Incoming GET /@vite/client
+2026-02-10 13:48:37,675 [INFO] QMS-Brain: Completed GET /@vite/client in 1.54ms | Status: 200
+2026-02-10 13:49:04,233 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:49:04,233 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:49:04,235 [INFO] QMS-Brain: Completed GET / in 1.57ms | Status: 200
+2026-02-10 13:49:04,377 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 13:49:04,378 [WARNING] QMS-Brain: Static resource not found: favicon.ico
+2026-02-10 13:49:04,378 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.01ms | Status: 404
+2026-02-10 13:49:17,087 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:49:17,089 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:49:17,089 [INFO] QMS-Brain: Completed GET / in 1.54ms | Status: 200
+2026-02-10 13:49:17,602 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:49:17,603 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:49:17,605 [INFO] QMS-Brain: Completed GET / in 3.04ms | Status: 200
+2026-02-10 13:49:19,424 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 13:49:19,424 [WARNING] QMS-Brain: Static resource not found: favicon.ico
+2026-02-10 13:49:19,424 [INFO] QMS-Brain: Completed GET /favicon.ico in 0.51ms | Status: 404
+2026-02-10 13:53:31,312 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 13:53:36,341 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:53:36,342 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:53:36,343 [INFO] QMS-Brain: Completed GET / in 2.29ms | Status: 200
+2026-02-10 13:53:36,521 [INFO] QMS-Brain: Incoming GET /@vite/client
+2026-02-10 13:53:36,521 [INFO] QMS-Brain: Completed GET /@vite/client in 0.51ms | Status: 200
+2026-02-10 13:54:40,936 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 13:54:45,717 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:54:45,719 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:54:45,722 [INFO] QMS-Brain: Completed GET / in 4.65ms | Status: 200
+2026-02-10 13:54:46,691 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 13:54:46,692 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.57ms | Status: 200
+2026-02-10 13:54:49,981 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:54:49,982 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:54:49,984 [INFO] QMS-Brain: Completed GET / in 2.93ms | Status: 200
+2026-02-10 13:55:16,099 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:55:16,099 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:55:16,101 [INFO] QMS-Brain: Completed GET / in 1.53ms | Status: 200
+2026-02-10 13:55:16,145 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 13:55:16,147 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.53ms | Status: 200
+2026-02-10 13:55:35,813 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:55:35,813 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:55:35,814 [INFO] QMS-Brain: Completed GET / in 1.56ms | Status: 200
+2026-02-10 13:55:38,362 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 13:55:38,362 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 13:55:38,363 [INFO] QMS-Brain: Completed GET / in 1.51ms | Status: 200
+2026-02-10 13:55:39,024 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 13:55:39,027 [INFO] QMS-Brain: Completed GET /favicon.ico in 2.56ms | Status: 200
+2026-02-10 13:55:41,623 [INFO] QMS-Brain: Incoming GET /.well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:55:41,624 [WARNING] QMS-Brain: Static resource not found: .well-known/appspecific/com.chrome.devtools.json
+2026-02-10 13:55:41,624 [INFO] QMS-Brain: Completed GET /.well-known/appspecific/com.chrome.devtools.json in 1.56ms | Status: 404
+2026-02-10 14:01:05,501 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 14:01:35,670 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:01:35,671 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:01:35,674 [INFO] QMS-Brain: Completed GET / in 5.62ms | Status: 200
+2026-02-10 14:01:35,712 [INFO] QMS-Brain: Incoming GET /assets/index-BCT2CuFd.js
+2026-02-10 14:01:35,714 [INFO] QMS-Brain: Served /assets/index-BCT2CuFd.js with Content-Type: application/javascript
+2026-02-10 14:01:35,714 [INFO] QMS-Brain: Completed GET /assets/index-BCT2CuFd.js in 1.74ms | Status: 200
+2026-02-10 14:01:36,022 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 14:01:36,024 [INFO] QMS-Brain: Completed GET /favicon.ico in 3.04ms | Status: 200
+2026-02-10 14:05:22,348 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 14:05:23,937 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:05:23,938 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:05:23,941 [INFO] QMS-Brain: Completed GET / in 4.79ms | Status: 200
+2026-02-10 14:05:23,975 [INFO] QMS-Brain: Incoming GET /assets/index-BCT2CuFd.js
+2026-02-10 14:05:23,978 [INFO] QMS-Brain: Served /assets/index-BCT2CuFd.js with Content-Type: application/javascript
+2026-02-10 14:05:23,978 [INFO] QMS-Brain: Completed GET /assets/index-BCT2CuFd.js in 2.17ms | Status: 200
+2026-02-10 14:05:24,286 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 14:05:24,287 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.53ms | Status: 200
+2026-02-10 14:05:39,248 [INFO] QMS-Brain: Incoming POST /api/query
+2026-02-10 14:05:39,250 [INFO] QMS-Brain: Processing query: 你是谁...
+2026-02-10 14:05:39,250 [INFO] QMS-Brain: Completed POST /api/query in 1.56ms | Status: 200
+2026-02-10 14:06:10,465 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:06:10,467 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:06:10,468 [INFO] QMS-Brain: Completed GET / in 2.54ms | Status: 200
+2026-02-10 14:06:10,621 [INFO] QMS-Brain: Incoming GET /assets/index-BCT2CuFd.js
+2026-02-10 14:06:10,623 [INFO] QMS-Brain: Served /assets/index-BCT2CuFd.js with Content-Type: application/javascript
+2026-02-10 14:06:10,623 [INFO] QMS-Brain: Completed GET /assets/index-BCT2CuFd.js in 2.67ms | Status: 200
+2026-02-10 14:06:10,955 [INFO] QMS-Brain: Incoming GET /@vite/client
+2026-02-10 14:06:10,958 [INFO] QMS-Brain: Completed GET /@vite/client in 2.57ms | Status: 200
+2026-02-10 14:06:49,573 [INFO] QMS-Brain: Incoming POST /api/query
+2026-02-10 14:06:49,574 [INFO] QMS-Brain: Processing query: 你是谁？ ...
+2026-02-10 14:06:49,576 [INFO] QMS-Brain: Completed POST /api/query in 2.53ms | Status: 200
+2026-02-10 14:10:08,119 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 14:10:09,793 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:10:09,794 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:10:09,797 [INFO] QMS-Brain: Completed GET / in 4.73ms | Status: 200
+2026-02-10 14:10:09,820 [INFO] QMS-Brain: Incoming GET /assets/index-ithUJkmP.js
+2026-02-10 14:10:09,821 [INFO] QMS-Brain: Served /assets/index-ithUJkmP.js with Content-Type: application/javascript
+2026-02-10 14:10:09,821 [INFO] QMS-Brain: Completed GET /assets/index-ithUJkmP.js in 2.25ms | Status: 200
+2026-02-10 14:10:10,692 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 14:10:10,694 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.69ms | Status: 200
+2026-02-10 14:10:28,341 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:28,344 [INFO] QMS-Brain: Uploading file: GJZ-QP-01 记录控制程序.docx
+2026-02-10 14:10:28,345 [INFO] QMS-Brain: Completed POST /api/upload in 4.01ms | Status: 200
+2026-02-10 14:10:29,504 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:29,506 [INFO] QMS-Brain: Uploading file: GJZ-QP-02 文件控制程序.docx
+2026-02-10 14:10:29,507 [INFO] QMS-Brain: Completed POST /api/upload in 3.09ms | Status: 200
+2026-02-10 14:10:30,659 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:30,661 [INFO] QMS-Brain: Uploading file: GJZ-QP-03 质量方针和质量目标管理程序.docx
+2026-02-10 14:10:30,662 [INFO] QMS-Brain: Completed POST /api/upload in 4.46ms | Status: 200
+2026-02-10 14:10:31,817 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:31,820 [INFO] QMS-Brain: Uploading file: GJZ-QP-05人力资源控制程序.docx
+2026-02-10 14:10:31,820 [INFO] QMS-Brain: Completed POST /api/upload in 3.15ms | Status: 200
+2026-02-10 14:10:32,970 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:32,973 [INFO] QMS-Brain: Uploading file: GJZ-QP-06 基础设施及设备管理控制程序.docx
+2026-02-10 14:10:32,975 [INFO] QMS-Brain: Completed POST /api/upload in 4.95ms | Status: 200
+2026-02-10 14:10:34,126 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:34,130 [INFO] QMS-Brain: Uploading file: GJZ-QP-07 产品实现与策划控制程序.docx
+2026-02-10 14:10:34,132 [INFO] QMS-Brain: Completed POST /api/upload in 6.06ms | Status: 200
+2026-02-10 14:10:35,287 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:35,290 [INFO] QMS-Brain: Uploading file: GJZ-QP-08 风险管理控制程序.docx
+2026-02-10 14:10:35,292 [INFO] QMS-Brain: Completed POST /api/upload in 4.57ms | Status: 200
+2026-02-10 14:10:36,418 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:36,420 [INFO] QMS-Brain: Uploading file: GJZ-QP-09 与顾客相关的过程控制程序.docx
+2026-02-10 14:10:36,421 [INFO] QMS-Brain: Completed POST /api/upload in 3.02ms | Status: 200
+2026-02-10 14:10:37,600 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:37,602 [INFO] QMS-Brain: Uploading file: GJZ-QP-10 设计开发过程控制程序.docx
+2026-02-10 14:10:37,603 [INFO] QMS-Brain: Completed POST /api/upload in 3.11ms | Status: 200
+2026-02-10 14:10:38,752 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:38,755 [INFO] QMS-Brain: Uploading file: GJZ-QP-11 变更控制程序.docx
+2026-02-10 14:10:38,755 [INFO] QMS-Brain: Completed POST /api/upload in 3.02ms | Status: 200
+2026-02-10 14:10:39,916 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:39,917 [INFO] QMS-Brain: Uploading file: GJZ-QP-14 生产过程控制程序.docx
+2026-02-10 14:10:39,919 [INFO] QMS-Brain: Completed POST /api/upload in 3.07ms | Status: 200
+2026-02-10 14:10:41,061 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:41,062 [INFO] QMS-Brain: Uploading file: GJZ-QP-15 软件验证和确认过程控制程序.docx
+2026-02-10 14:10:41,063 [INFO] QMS-Brain: Completed POST /api/upload in 1.81ms | Status: 200
+2026-02-10 14:10:42,219 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:42,221 [INFO] QMS-Brain: Uploading file: GJZ-QP-16 产品标识和可追溯性控制程序.docx
+2026-02-10 14:10:42,223 [INFO] QMS-Brain: Completed POST /api/upload in 3.60ms | Status: 200
+2026-02-10 14:10:43,403 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:43,406 [INFO] QMS-Brain: Uploading file: GJZ-QP-17 顾客反馈和抱怨处理控制程序.docx
+2026-02-10 14:10:43,407 [INFO] QMS-Brain: Completed POST /api/upload in 4.57ms | Status: 200
+2026-02-10 14:10:44,585 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:44,588 [INFO] QMS-Brain: Uploading file: GJZ-QP-20 不合格品控制程序.docx
+2026-02-10 14:10:44,591 [INFO] QMS-Brain: Completed POST /api/upload in 5.68ms | Status: 200
+2026-02-10 14:10:45,753 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:45,754 [INFO] QMS-Brain: Uploading file: GJZ-QP-23 纠正与预防措施控制程序.docx
+2026-02-10 14:10:45,754 [INFO] QMS-Brain: Completed POST /api/upload in 1.72ms | Status: 200
+2026-02-10 14:10:46,912 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:46,913 [INFO] QMS-Brain: Uploading file: GJZ-QP-26 防护和交付控制程序.docx
+2026-02-10 14:10:46,915 [INFO] QMS-Brain: Completed POST /api/upload in 2.50ms | Status: 200
+2026-02-10 14:10:48,087 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:48,088 [INFO] QMS-Brain: Uploading file: GJZ-QP-27 产品信息告知程序.docx
+2026-02-10 14:10:48,089 [INFO] QMS-Brain: Completed POST /api/upload in 3.04ms | Status: 200
+2026-02-10 14:10:49,252 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:49,255 [INFO] QMS-Brain: Uploading file: GJZ-QP-29 软件开发生存周期程序.docx
+2026-02-10 14:10:49,255 [INFO] QMS-Brain: Completed POST /api/upload in 3.09ms | Status: 200
+2026-02-10 14:10:50,410 [INFO] QMS-Brain: Incoming POST /api/upload
+2026-02-10 14:10:50,414 [INFO] QMS-Brain: Uploading file: GJZ-QP-30 监视和测量设备控制程序.docx
+2026-02-10 14:10:50,415 [INFO] QMS-Brain: Completed POST /api/upload in 4.56ms | Status: 200
+2026-02-10 14:10:56,052 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:10:56,053 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:10:56,054 [INFO] QMS-Brain: Completed GET / in 1.52ms | Status: 200
+2026-02-10 14:10:56,071 [INFO] QMS-Brain: Incoming GET /assets/index-ithUJkmP.js
+2026-02-10 14:10:56,074 [INFO] QMS-Brain: Served /assets/index-ithUJkmP.js with Content-Type: application/javascript
+2026-02-10 14:10:56,074 [INFO] QMS-Brain: Completed GET /assets/index-ithUJkmP.js in 3.03ms | Status: 200
+2026-02-10 14:13:16,317 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:13:16,318 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:13:16,318 [INFO] QMS-Brain: Completed GET / in 1.01ms | Status: 200
+2026-02-10 14:13:16,338 [INFO] QMS-Brain: Incoming GET /assets/index-ithUJkmP.js
+2026-02-10 14:13:16,339 [INFO] QMS-Brain: Served /assets/index-ithUJkmP.js with Content-Type: application/javascript
+2026-02-10 14:13:16,339 [INFO] QMS-Brain: Completed GET /assets/index-ithUJkmP.js in 1.19ms | Status: 200
+2026-02-10 14:13:16,436 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 14:13:16,438 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.58ms | Status: 200
+2026-02-10 14:14:57,492 [INFO] QMS-Brain: Incoming GET /docs
+2026-02-10 14:14:57,494 [INFO] QMS-Brain: Completed GET /docs in 2.39ms | Status: 200
+2026-02-10 14:14:58,866 [INFO] QMS-Brain: Incoming GET /openapi.json
+2026-02-10 14:14:58,873 [INFO] QMS-Brain: Completed GET /openapi.json in 7.22ms | Status: 200
+2026-02-10 14:16:05,592 [INFO] QMS-Brain: Incoming POST /api/query
+2026-02-10 14:16:05,594 [INFO] QMS-Brain: Processing query: 软件生命周期在哪个文件中？ ...
+2026-02-10 14:16:05,594 [INFO] QMS-Brain: Retrieving relevant documents...
+2026-02-10 14:16:05,594 [INFO] QMS-Brain: Generating answer with retrieved context...
+2026-02-10 14:16:49,435 [INFO] httpx: HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-02-10 14:16:49,435 [INFO] QMS-Brain: Completed POST /api/query in 43842.75ms | Status: 200
+2026-02-10 14:23:13,328 [INFO] QMS-Brain: === QMS-Brain Server Starting ===
+2026-02-10 14:23:16,291 [INFO] QMS-Brain: Incoming GET /
+2026-02-10 14:23:16,292 [INFO] QMS-Brain: Serving root index.html
+2026-02-10 14:23:16,296 [INFO] QMS-Brain: Completed GET / in 5.08ms | Status: 200
+2026-02-10 14:23:16,316 [INFO] QMS-Brain: Incoming GET /assets/index-CXoUUlRd.js
+2026-02-10 14:23:16,318 [INFO] QMS-Brain: Served /assets/index-CXoUUlRd.js with Content-Type: application/javascript
+2026-02-10 14:23:16,318 [INFO] QMS-Brain: Completed GET /assets/index-CXoUUlRd.js in 1.82ms | Status: 200
+2026-02-10 14:23:17,182 [INFO] QMS-Brain: Incoming GET /favicon.ico
+2026-02-10 14:23:17,184 [INFO] QMS-Brain: Completed GET /favicon.ico in 1.51ms | Status: 200
+2026-02-10 14:23:18,822 [INFO] QMS-Brain: Incoming GET /api/documents
+2026-02-10 14:23:18,822 [INFO] QMS-Brain: Fetching documents list...
+2026-02-10 14:23:18,824 [INFO] QMS-Brain: Found 20 documents
+2026-02-10 14:23:18,825 [INFO] QMS-Brain: Completed GET /api/documents in 3.55ms | Status: 200
